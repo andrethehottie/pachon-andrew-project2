@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cypher Credit Planner</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+      <header>
+    <h1>Cypher Credit Planner</h1>
+    <nav>
+        <a href="index.html">Cypher Guide</a>
+        <a href="tool.html">Credit Planner</a>
+    </nav>
+    </header>
+    <main>
+        <h2>Plan your credits</h2>
+        <p>Enter your credits and how many rounds, pick <em>win</em> or <em>loss</em>, then press Calculate.</p>
+<div class="field">
+        <label for="startCredits">Starting credits</label>
+        <input type="number" id="startCredits">
+        </div>
+            <div class="field">
+            <label for="roundCount">Number of rounds</label>
+            <input type="number" id="roundCount">
+        </div>
+        <div class="field">
+        <label for="roundResult">Round result</label>
+        <select id="roundResult">
+        <option value="win">Win (+3000)</option>
+        <option value="loss">Loss (+1900)</option>
+        </select>
+        </div>
+        <button type="button" id="calculateBtn">Calculate</button>
+        <p id="message"></p>
+        <ul id="results"></ul>
+    </main>
+    <footer><p>Fan project made by Andrew Pachon. Valorant is made by Riot Games. Learn more on the <a href="https://playvalorant.com/">official Valorant website</a>. Last updated <time datetime="2026-12-16">December 16, 2026</time></p></footer>
